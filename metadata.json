@@ -1,0 +1,5 @@
+{
+  "name": "RecomiendaAPP",
+  "description": "Tu asistente experto para recomendaciones personalizadas de productos, servicios y entretenimiento, potenciado por Google Gemini.",
+  "requestFramePermissions": []
+}
